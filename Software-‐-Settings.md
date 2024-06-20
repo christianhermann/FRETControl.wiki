@@ -29,6 +29,9 @@ C:\Users\[User]\Documents\FRETControl\Settings\Startup
 ![2024-06-19 14_28_14-MATLAB App](https://github.com/christianhermann/FRETControl/assets/89738195/d5fcd053-ee7f-4226-b58b-1e729219170a)
 * Use low data mode to limit stored data to the bare minimum and save space
 
+## Set Y-Axis
+* Captures data for a few seconds and calculates the Y-axis limits to ensure that the data is visible in the plots. 
+
 ## Plots and demodulators
 
 ![2024-06-19 14_05_26-FRETControl - Kopie](https://github.com/christianhermann/FRETControl/assets/89738195/45d6098d-5243-441e-bc5c-a18f30fe114b)
