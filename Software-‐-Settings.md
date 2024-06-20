@@ -11,7 +11,8 @@ C:\Users\[User]\Documents\FRETControl\Settings\Startup
 * Port: Port of the amplifier. Do not change this value. The current port can be seen in the LabOne software.
 * API Level: The API level required to communicate with the amplifier. Do not change.
 * Demodulators: The various demodulators that will be used. Do not change unless you know what you are doing.
-* Data array size: The size of the preallocated data array. Do not change this unless you know what you are doing.
+* Size data array: The size of the preallocated data array. Do not change this unless you know what you are doing.
+* Check Connection: Test if FRETControl is able to connect to the MFLI Lock-In amplifier with the current settings.
 ## MFLI Lock-in Amplifier
 ![2024-06-19 14_06_27-MATLAB App Settings Amplifier](https://github.com/christianhermann/FRETControl/assets/89738195/49aac2cc-ece1-4690-8b24-99b7a594667b)
 ## Plots
