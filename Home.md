@@ -1,15 +1,15 @@
 # Table of content:
 
 ## Software
-* ### [Installation](Installation)
-* ### [Settings](Settings)
-    * [MFLI Lock-in Amplifier Connection](Settings#connection)
-    * [MFLI Lock-in Amplifier](Settings#amplifier)
-    * [Plots](Settings#plots)
-    * [Other](Settings#other)
-* ### [General](General)
+* ### [Installation](Software-‐-Installation)
+* ### [Settings](Software-‐-Settings)
+    * [MFLI Lock-in Amplifier Connection](Software-‐-Settings#connection)
+    * [MFLI Lock-in Amplifier](Software-‐-Settings#amplifier)
+    * [Plots](Software-‐-Settings#plots)
+    * [Other](Software-‐-Settings#other)
+* ### [General](Software-‐-General)
 ## Hardware
-* ### [MFLI Lock-in Amplifier](MFLI-Lock-in-Amplifier)
+* ### [MFLI Lock-in Amplifier](MFLI-Lock---in-Amplifier)
 * ### [Microscope](Microscope)
     * [Settings](Microscope#settings)
     * [LEDs](Microscope#leds)
