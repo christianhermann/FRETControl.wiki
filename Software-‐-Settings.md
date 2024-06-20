@@ -23,5 +23,12 @@ C:\Users\[User]\Documents\FRETControl\Settings\Startup
 * Demodulator Oscillator 1-4: Selects which oscillator is used to demodulate the data in each demodulator.
 ## Plots
 ![2024-06-19 14_07_07-MATLAB App](https://github.com/christianhermann/FRETControl/assets/89738195/4cce5bcb-37c2-4ac3-b6c9-b2300dd01239)
+* Set the default values for each plot axis and line color.
+* Specify how the ratios are calculated.
 ## Other
 ![2024-06-19 14_28_14-MATLAB App](https://github.com/christianhermann/FRETControl/assets/89738195/d5fcd053-ee7f-4226-b58b-1e729219170a)
+* Use low data mode to limit stored data to the bare minimum and save space
+
+## Plots and demodulators
+
+![2024-06-19 14_05_26-FRETControl - Kopie](https://github.com/christianhermann/FRETControl/assets/89738195/45d6098d-5243-441e-bc5c-a18f30fe114b)
