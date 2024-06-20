@@ -20,7 +20,7 @@
 
 
 ## General
-* ### [Layout diagram](Layout-diagram]
+* ### [Layout diagram](Layout-diagram)
 * ### [Beam paths](Beam-paths)
 * ### [Biozone 6 infos](Biozone6)
 
