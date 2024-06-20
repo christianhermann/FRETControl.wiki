@@ -15,6 +15,12 @@ C:\Users\[User]\Documents\FRETControl\Settings\Startup
 * Check Connection: Test if FRETControl is able to connect to the MFLI Lock-In amplifier with the current settings.
 ## MFLI Lock-in Amplifier
 ![2024-06-19 14_06_27-MATLAB App Settings Amplifier](https://github.com/christianhermann/FRETControl/assets/89738195/49aac2cc-ece1-4690-8b24-99b7a594667b)
+* Frequency Oscillator 1-4: The frequency for the internal oscillators of the MFLI amplifier. These frequencies are used for demodulation, so they should be the same as the lighting frequency.
+* Transfer Rate 1-4: The data transfer rate from the amplifier to the computer in Sa/s. 7-10 times higher than the low pass filter bandwidth is recommended.
+* LED Wavelength 1-4: The wavelengths of the LEDs with the same lighting frequency as the frequency of the oscillator 1-4. This setting is purely cosmetic and serves as an orientation for the graphs.
+* Low Pass Filter 1-4: Low-pass filters for the demodulated data from each oscillator.
+* Demodulator 1-4 Input: The input stream for each demodulator. Can be SignalIn 1 (voltage) or CurrentIn 1 (current).
+* Demodulator Oscillator 1-4: Selects which oscillator is used to demodulate the data in each demodulator.
 ## Plots
 ![2024-06-19 14_07_07-MATLAB App](https://github.com/christianhermann/FRETControl/assets/89738195/4cce5bcb-37c2-4ac3-b6c9-b2300dd01239)
 ## Other
