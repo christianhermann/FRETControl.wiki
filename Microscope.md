@@ -1,3 +1,4 @@
+## Settings
 ![Bild2](https://github.com/christianhermann/FRETControl/assets/89738195/06cd8982-1b77-46d9-b8d3-3312e2f03459)
 
 ***
@@ -11,3 +12,5 @@
 ***
 
 ![Bild4](https://github.com/christianhermann/FRETControl/assets/89738195/268ccd94-c594-4d3d-b234-e7539ba6ea83)
+
+## LEDs
