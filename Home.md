@@ -3,10 +3,10 @@
 ## Software
 * ### [Installation](Software-‐-Installation)
 * ### [Settings](Software-‐-Settings)
-    * [MFLI Lock-in Amplifier Connection](Software-‐-Settings#connection)
-    * [MFLI Lock-in Amplifier](Software-‐-Settings#amplifier)
-    * [Plots](Software-‐-Settings#plots)
-    * [Other](Software-‐-Settings#other)
+    * [MFLI Lock-in Amplifier Connection](Software-‐-Settings#MFLI-Lock---in-Amplifier-Connection)
+    * [MFLI Lock-in Amplifier](Software-‐-Settings#MFLI---Lock-in-Amplifier)
+    * [Plots](Software-‐-Settings#Plots)
+    * [Other](Software-‐-Settings#Other)
 * ### [General](Software-‐-General)
 ## Hardware
 * ### [MFLI Lock-in Amplifier](MFLI-Lock---in-Amplifier)
