@@ -4,7 +4,7 @@
 * ### [Installation](Software-‐-Installation)
 * ### [Settings](Software-‐-Settings)
     * [MFLI Lock-in Amplifier Connection](Software-‐-Settings#mfli-lock-in-amplifier-connection)
-    * [MFLI Lock-in Amplifier](Software-‐-#Settings#mfli-lock-in-amplifier)
+    * [MFLI Lock-in Amplifier](Software-‐-Settings#mfli-lock-in-amplifier)
     * [Plots](Software-‐-Settings#Plots)
     * [Other](Software-‐-Settings#Other)
 * ### [General](Software-‐-General)
