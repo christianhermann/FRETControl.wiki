@@ -12,8 +12,8 @@
 * ### [MFLI Lock-in Amplifier](MFLI-Lock-in-Amplifier)
 * ### [Microscope](Microscope)
     * [Settings](Microscope#settings)
-* ### [Other devices](Other-devices)
-    * [Frequency generators](Other-devices#frequency-generators)
+* ### [Other devices](Other‐devices)
+    * [Frequency generators](Other‐devices#frequency-generators)
 
 
 
