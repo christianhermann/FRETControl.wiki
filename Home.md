@@ -13,7 +13,6 @@
 * ### [Microscope](Microscope)
     * [Settings](Microscope#settings)
 * ### [Other devices](Other-devices)
-    * [PMTs](Other-devices#pmts)
     * [Frequency generators](Other-devices#frequency-generators)
 
 
