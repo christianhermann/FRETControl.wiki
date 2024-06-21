@@ -19,6 +19,8 @@
 
 ## General
 * ### [Layout diagram](Layout-diagram)
+     * [General](Layout-diagram#general-setup)
+     * [Demodulators](Layout-diagram#demodulators)
 * ### [Beam paths](Beam-paths)
 * ### [Biozone 6 infos](Biozone6)
 
