@@ -12,7 +12,6 @@
 * ### [MFLI Lock-in Amplifier](MFLI-Lock-in-Amplifier)
 * ### [Microscope](Microscope)
     * [Settings](Microscope#settings)
-    * [LEDs](Microscope#leds)
 * ### [Other devices](Other-devices)
     * [PMTs](Other-devices#pmts)
     * [Frequency generators](Other-devices#frequency-generators)
