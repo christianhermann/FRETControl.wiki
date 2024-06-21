@@ -6,7 +6,8 @@ C:\Users\[User]\Documents\FRETControl\Settings\Startup
 * Nearly all settings can be checked and changed through the Labone Software.
 ## MFLI Lock-in Amplifier Connection
 ![2024-06-19 14_06_07-MATLAB App Settings Connection](https://github.com/christianhermann/FRETControl/assets/89738195/38e9aac5-249b-4c86-b50d-255d0ac95479)
-* IP Address: The IP address is needed to connect to the MFLI lock-in amplifier. Sometimes the IP changes due to network changes. The current IP can be viewed in the LabOne software.
+* IP Address: The IP address is needed to connect to the MFLI lock-in amplifier. Sometimes the IP changes due to network changes. The current IP can be viewed in the LabOne software.     
+![IP](https://github.com/christianhermann/FRETControl/assets/89738195/ef397bc3-0178-48ce-8566-9a90059d6a88)
 * Device ID: The serial number of the amplifier. Do not change this unless you are changing the amplifier.
 * Port: Port of the amplifier. Do not change this value. The current port can be seen in the LabOne software.
 * API Level: The API level required to communicate with the amplifier. Do not change.
