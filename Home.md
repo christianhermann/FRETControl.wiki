@@ -14,8 +14,8 @@
     * [Settings](Microscope#settings)
     * [LEDs](Microscope#leds)
 * ### [Other devices](Other-devices)
-    * [PMTs](Other#pmts)
-    * [Frequency generators](Other#frequency-generators)
+    * [PMTs](Other-devices#pmts)
+    * [Frequency generators](Other-devices#frequency-generators)
 
 
 
