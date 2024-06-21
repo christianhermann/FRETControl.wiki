@@ -9,7 +9,7 @@
     * [Other](Software-‐-Settings#Other)
 * ### [General](Software-‐-General)
 ## Hardware
-* ### [MFLI Lock-in Amplifier](MFLI-Lock---in-Amplifier)
+* ### [MFLI Lock-in Amplifier](MFLI-Lock-in-Amplifier)
 * ### [Microscope](Microscope)
     * [Settings](Microscope#settings)
     * [LEDs](Microscope#leds)
