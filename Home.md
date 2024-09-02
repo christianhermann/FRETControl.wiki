@@ -5,14 +5,14 @@
 * ### [Settings](Software-‐-Settings)
     * [MFLI Lock-in Amplifier Connection](Software-‐-Settings#mfli-lock-in-amplifier-connection)
     * [MFLI Lock-in Amplifier](Software-‐-Settings#mfli-lock-in-amplifier)
-    * [Plots](Software-‐-Settings#Plots)
-    * [Other](Software-‐-Settings#Other)
-* ### [General](Software-‐-General)
+    * [Plots](Software_Settings#Plots)
+    * [Other](Software_Settings#Other)
+* ### [General](Software_General)
 ## Hardware
 * ### [MFLI Lock-in Amplifier](MFLI-Lock-in-Amplifier)
 * ### [Microscope](Microscope)
     * [Settings](Microscope#settings)
-* ### [Other devices](Other‐devices)
+* ### [Other devices](Other_devices)
     * [Frequency generators](Other‐devices#frequency-generators)
 
 
